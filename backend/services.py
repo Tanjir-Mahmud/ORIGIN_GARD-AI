@@ -1,8 +1,8 @@
 import httpx
 import json
 
-YOU_API_KEY = "ydc-sk-1cbe900da8d802b2-cPamcsqttQfPH0gZVdFWXnwBv6I95E84-9b19a407"
-OPENROUTER_API_KEY = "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"
+YOU_API_KEY = "YOU.com API"
+OPENROUTER_API_KEY = "Openrouter API"
 
 async def fetch_tariff_bulletin(product_name: str, origin_country: str, destination_country: str) -> str:
     url_search = "https://api.ydc-index.io/search"
