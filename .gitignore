@@ -25,3 +25,10 @@ Thumbs.db
 result.txt
 test_out.txt
 patched.tsx
+backend_*.txt
+*.log
+error.txt
+backend_log.txt
+backend_out.txt
+backend_err.txt
+frontend/err.txt
