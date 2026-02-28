@@ -1,0 +1,4 @@
+(sqlite3.OperationalError) table analysis_results has no column named destination_country
+[SQL: INSERT INTO analysis_results (material_name, origin_country, destination_country, weight_percentage, unit_cost, sector, hs_code, tariff_rate, base_tariff, preferential_threshold, is_compliant, potential_savings, audit_log, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('Test', 'Test', 'Test', 10.0, 10.0, 'General', '1234.56', 0.0, 0.19, 51.0, 'True', 0.0, '[]', '2026-02-22 19:43:02.782055')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
